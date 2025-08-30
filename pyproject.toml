@@ -1,0 +1,10 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+authors = [{ name = "Ben Ruijl", email = "benruyl@gmail.com" }]
+name = "bug"
+
+[tool.maturin]
+features = ["pyo3/extension-module"]
